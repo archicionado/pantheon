@@ -5,7 +5,7 @@ status: Superseded by ADR 0006
 date: 2026-04-20
 author: romain.vasseur
 technologies: [Go]
-elements: [Forge Worker]
+subject: Forge Worker
 superseded-by: [6]
 ---
 

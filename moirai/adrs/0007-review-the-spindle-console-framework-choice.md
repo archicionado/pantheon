@@ -5,7 +5,8 @@ status: Proposed
 date: 2026-09-05
 author: romain.vasseur
 technologies: []
-elements: [Spindle Console]
+subject: Spindle Console
+concerns: [Olympus]
 supersedes: [6]
 ---
 

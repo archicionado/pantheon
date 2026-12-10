@@ -5,7 +5,7 @@ status: Rejected
 date: 2026-06-02
 author: romain.vasseur
 technologies: [Blazor WebAssembly]
-elements: [Consent Console]
+subject: Consent Console
 ---
 
 ## Decision Outcome

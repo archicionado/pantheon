@@ -5,7 +5,7 @@ status: Rejected
 date: 2026-09-29
 author: romain.vasseur
 technologies: []
-elements: [Ambrosia]
+subject: Ambrosia
 ---
 
 ## Decision Outcome

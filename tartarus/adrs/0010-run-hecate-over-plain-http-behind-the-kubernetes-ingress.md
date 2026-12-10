@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: [Keycloak]
-elements: [Hecate]
+subject: Hecate
+impacts: [Cerberus, Charon]
 related: [7]
 ---
 

@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-04-14
 author: romain.vasseur
 technologies: [Kafka Streams, Kotlin]
-elements: [Muses]
+subject: Muses
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-04-02
 author: romain.vasseur
 technologies: [System.Threading.RateLimiting]
-elements: [Ambrosia, Rate Limiter, Zeus Gateway]
+subject: Zeus Gateway
+concerns: [Ambrosia, Rate Limiter]
 ---
 
 ## Decision Outcome

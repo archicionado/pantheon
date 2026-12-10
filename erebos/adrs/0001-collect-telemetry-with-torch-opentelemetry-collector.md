@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-01-10
 author: romain.vasseur
 technologies: [OpenTelemetry Collector]
-elements: [Shadows, Torch, Twilight]
+subject: Torch
+concerns: [Shadows, Twilight]
 ---
 
 ## Decision Outcome

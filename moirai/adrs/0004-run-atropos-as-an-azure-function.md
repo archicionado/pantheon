@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-04-17
 author: romain.vasseur
 technologies: [Azure Function]
-elements: [Atropos]
+subject: Atropos
+concerns: [Signal Hub]
 ---
 
 ## Decision Outcome

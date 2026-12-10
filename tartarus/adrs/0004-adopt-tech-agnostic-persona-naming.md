@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-09-21
 author: romain.vasseur
 technologies: [Keycloak, pgweb]
-elements: [Anamnesis, Hecate]
+subject: Hecate
+concerns: [Anamnesis]
+impacts: [Cerberus]
 related: [3, 6]
 ---
 

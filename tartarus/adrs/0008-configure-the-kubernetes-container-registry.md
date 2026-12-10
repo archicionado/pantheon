@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: []
-elements: []
+impacts: [Cerberus, Charon, Hecate, Minos]
 related: [3, 4, 7]
 ---
 

@@ -5,7 +5,6 @@ status: Accepted
 date: 2026-09-27
 author: romain.vasseur
 technologies: [Structurizr DSL]
-elements: []
 ---
 
 ## Decision Outcome

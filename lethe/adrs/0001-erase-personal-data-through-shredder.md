@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-01-15
 author: romain.vasseur
 technologies: []
-elements: [Lethe API, Shredder]
+subject: Shredder
+concerns: [Lethe, Lethe API]
 ---
 
 ## Decision Outcome

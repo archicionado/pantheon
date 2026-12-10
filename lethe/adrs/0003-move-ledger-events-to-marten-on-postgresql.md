@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-02-26
 author: romain.vasseur
 technologies: [Marten, PostgreSQL]
-elements: [Ledger]
+subject: Ledger
 ---
 
 ## Decision Outcome

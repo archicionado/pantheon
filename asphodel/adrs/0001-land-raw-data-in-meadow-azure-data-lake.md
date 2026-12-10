@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-01-12
 author: romain.vasseur
 technologies: [Azure Data Lake]
-elements: [Meadow]
+subject: Meadow
 ---
 
 ## Decision Outcome

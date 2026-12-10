@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-05-05
 author: romain.vasseur
 technologies: [PostgreSQL]
-elements: [Loom]
+subject: Loom
 ---
 
 ## Decision Outcome

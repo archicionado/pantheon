@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-24
 author: romain.vasseur
 technologies: [OpenTelemetry]
-elements: [Erebos, Torch, Watchtower]
+subject: Erebos
+concerns: [Dashboards, Torch, Watchtower]
 ---
 
 ## Decision Outcome

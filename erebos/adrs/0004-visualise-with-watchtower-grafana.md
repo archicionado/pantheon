@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-03-11
 author: romain.vasseur
 technologies: [Grafana]
-elements: [Watchtower]
+subject: Watchtower
 ---
 
 ## Decision Outcome

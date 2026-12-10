@@ -5,7 +5,9 @@ status: Superseded by ADR 0009
 date: 2026-10-02
 author: romain.vasseur
 technologies: [RabbitMQ]
-elements: []
+subject: Hermes
+concerns: [Harp, River, Signal Hub, Styx]
+impacts: [Lethe, Tartarus]
 superseded-by: [9]
 ---
 

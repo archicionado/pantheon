@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-04-21
 author: romain.vasseur
 technologies: [Rust]
-elements: [Audit CLI]
+subject: Audit CLI
 ---
 
 ## Decision Outcome

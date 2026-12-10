@@ -5,7 +5,8 @@ status: Rejected
 date: 2026-07-01
 author: romain.vasseur
 technologies: [React]
-elements: [Olympus Portal]
+subject: Olympus Portal
+concerns: [Olympus]
 ---
 
 ## Decision Outcome

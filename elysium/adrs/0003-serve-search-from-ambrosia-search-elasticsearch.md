@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-03-03
 author: romain.vasseur
 technologies: [Elasticsearch]
-elements: [Ambrosia Search]
+subject: Ambrosia Search
 ---
 
 ## Decision Outcome

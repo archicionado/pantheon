@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-01-20
 author: romain.vasseur
 technologies: [Apache Kafka]
-elements: [Ambrosia Search, Feed Service, Harp, Muses]
+subject: Harp
+concerns: [Ambrosia Search, Elysium, Feed Service, Muses]
 ---
 
 ## Decision Outcome

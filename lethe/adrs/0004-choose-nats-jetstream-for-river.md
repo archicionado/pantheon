@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-03-19
 author: romain.vasseur
 technologies: [NATS JetStream]
-elements: [River]
+subject: River
+concerns: [Lethe, Lethe API, Shredder]
 ---
 
 ## Decision Outcome

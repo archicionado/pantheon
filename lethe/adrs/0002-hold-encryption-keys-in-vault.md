@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-01-30
 author: romain.vasseur
 technologies: [HashiCorp Vault]
-elements: [Vault]
+subject: Vault
 ---
 
 ## Decision Outcome

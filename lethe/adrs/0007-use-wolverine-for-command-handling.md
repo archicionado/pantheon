@@ -5,7 +5,8 @@ status: Proposed
 date: 2026-08-25
 author: romain.vasseur
 technologies: [Wolverine]
-elements: [Lethe API, Outbox]
+subject: Lethe API
+concerns: [Lethe]
 ---
 
 ## Decision Outcome

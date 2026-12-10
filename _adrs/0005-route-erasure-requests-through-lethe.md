@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-26
 author: romain.vasseur
 technologies: []
-elements: [Lethe, Shredder]
+subject: Lethe
+concerns: [Shredder]
 ---
 
 ## Decision Outcome

@@ -5,7 +5,7 @@ status: Proposed
 date: 2026-09-10
 author: romain.vasseur
 technologies: [FastAPI, Python]
-elements: [Athena Planner]
+subject: Athena Planner
 ---
 
 ## Decision Outcome

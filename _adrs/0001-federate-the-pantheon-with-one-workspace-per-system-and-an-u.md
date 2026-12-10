@@ -5,7 +5,6 @@ status: Accepted
 date: 2026-09-22
 author: romain.vasseur
 technologies: [Federated workspaces, Structurizr DSL]
-elements: []
 ---
 
 ## Decision Outcome

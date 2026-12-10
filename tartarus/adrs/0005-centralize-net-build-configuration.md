@@ -5,7 +5,6 @@ status: Accepted
 date: 2026-09-21
 author: romain.vasseur
 technologies: [Central Package Management (.NET)]
-elements: []
 ---
 
 ## Decision Outcome

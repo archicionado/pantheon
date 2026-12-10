@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-21
 author: romain.vasseur
 technologies: [OpenTelemetry, RabbitMQ.Client]
-elements: [Charon, Minos, Styx]
+subject: Styx
+impacts: [Charon, Judge, Minos, Soul]
 related: [2]
 ---
 

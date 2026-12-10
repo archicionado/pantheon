@@ -5,7 +5,8 @@ status: Superseded by ADR 0016
 date: 2026-10-22
 author: romain.vasseur
 technologies: [Keycloak]
-elements: [Hecate]
+subject: Hecate
+impacts: [Cerberus]
 related: [11, 13, 14]
 superseded-by: [16]
 ---

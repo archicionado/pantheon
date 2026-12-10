@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-02-05
 author: romain.vasseur
 technologies: [Azure Cosmos DB]
-elements: [Nectar]
+subject: Nectar
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Rejected
 date: 2026-06-03
 author: romain.vasseur
 technologies: [Apache Spark, JDBC]
-elements: [Reaper, Warehouse]
+subject: Reaper
+impacts: [Warehouse]
 ---
 
 ## Decision Outcome

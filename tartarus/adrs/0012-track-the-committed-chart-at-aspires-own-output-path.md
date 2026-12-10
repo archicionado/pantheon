@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: []
-elements: []
+subject: Tartarus
+impacts: [Hecate]
 related: [8, 11]
 ---
 

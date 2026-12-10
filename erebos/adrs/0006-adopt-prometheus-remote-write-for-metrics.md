@@ -5,7 +5,7 @@ status: Proposed
 date: 2026-08-12
 author: romain.vasseur
 technologies: []
-elements: [Torch]
+subject: Torch
 ---
 
 ## Decision Outcome

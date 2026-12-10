@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-02-18
 author: romain.vasseur
 technologies: [Azure Service Bus]
-elements: [Athena Planner, Forge Worker, Hermes]
+subject: Hermes
+concerns: [Athena Planner, Forge Worker]
 ---
 
 ## Decision Outcome

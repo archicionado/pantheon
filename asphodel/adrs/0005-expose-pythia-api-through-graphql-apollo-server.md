@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-04-08
 author: romain.vasseur
 technologies: [Apollo Server, DataLoader, Node.js]
-elements: [Pythia API]
+subject: Pythia API
 ---
 
 ## Decision Outcome

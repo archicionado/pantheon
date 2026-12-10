@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: [Keycloak]
-elements: [Clio, Hecate, Themis]
+subject: Tartarus
+concerns: [Clio, Hecate, Themis]
+impacts: [Cerberus, Charon]
 related: [4, 6]
 ---
 

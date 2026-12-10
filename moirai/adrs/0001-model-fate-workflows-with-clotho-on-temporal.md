@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-02-02
 author: romain.vasseur
 technologies: [Temporal]
-elements: [Clotho]
+subject: Clotho
 ---
 
 ## Decision Outcome

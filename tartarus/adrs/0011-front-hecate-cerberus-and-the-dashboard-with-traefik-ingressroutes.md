@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: []
-elements: [Cerberus, Hecate]
+subject: Hecate
+concerns: [Cerberus, Tartarus]
+impacts: [Charon]
 related: [7, 8, 10]
 ---
 

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-02-24
 author: romain.vasseur
 technologies: [.NET, gRPC]
-elements: [Clotho, Lachesis, Spindle Console]
+subject: Lachesis
+concerns: [Clotho, Spindle Console]
 ---
 
 ## Decision Outcome

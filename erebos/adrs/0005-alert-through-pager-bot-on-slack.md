@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-04-09
 author: romain.vasseur
 technologies: [Slack Bot]
-elements: [Pager Bot]
+subject: Pager Bot
 ---
 
 ## Decision Outcome

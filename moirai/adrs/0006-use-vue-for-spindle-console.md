@@ -5,7 +5,8 @@ status: Superseded by ADR-0007
 date: 2026-03-10
 author: romain.vasseur
 technologies: [TypeScript, Vue]
-elements: [Spindle Console]
+subject: Spindle Console
+impacts: [Olympus]
 superseded-by: [7]
 ---
 

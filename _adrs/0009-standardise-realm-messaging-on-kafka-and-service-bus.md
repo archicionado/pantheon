@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-11-05
 author: romain.vasseur
 technologies: [RabbitMQ]
-elements: []
+subject: Hermes
+concerns: [Harp, Styx]
+impacts: [River, Signal Hub]
 supersedes: [6]
 ---
 

@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-10-02
 author: romain.vasseur
 technologies: [Structurizr Lite]
-elements: [Clio, Themis]
+subject: Clio
+concerns: [Mnemosyne, Themis]
+impacts: [Hecate, Styx]
 related: [3, 4]
 ---
 

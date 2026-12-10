@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-03-12
 author: romain.vasseur
 technologies: [Redis]
-elements: [Ambrosia, Athena Planner]
+subject: Ambrosia
+concerns: [Athena Planner]
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-01-28
 author: romain.vasseur
 technologies: [Apache Spark, PySpark, Spark SQL]
-elements: [Reaper]
+subject: Reaper
+concerns: [Meadow]
 ---
 
 ## Decision Outcome

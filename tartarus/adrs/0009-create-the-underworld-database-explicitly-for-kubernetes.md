@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-10-21
 author: romain.vasseur
 technologies: [PostgreSQL]
-elements: [Mnemosyne]
+subject: Mnemosyne
+impacts: [Charon, Minos]
 related: [2, 7]
 ---
 

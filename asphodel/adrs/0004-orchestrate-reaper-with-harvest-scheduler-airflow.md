@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-02-23
 author: romain.vasseur
 technologies: [Airflow]
-elements: [Harvest Scheduler, Reaper]
+subject: Reaper
+concerns: [Harvest Scheduler]
 ---
 
 ## Decision Outcome

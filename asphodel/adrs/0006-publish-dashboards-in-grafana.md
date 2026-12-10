@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-05-12
 author: romain.vasseur
 technologies: [Grafana]
-elements: [Dashboards]
+subject: Dashboards
+concerns: [Pythia API, Warehouse]
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-25
 author: romain.vasseur
 technologies: []
-elements: [Olympus, Zeus Gateway]
+subject: Zeus Gateway
+concerns: [Olympus]
 ---
 
 ## Decision Outcome

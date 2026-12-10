@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-23
 author: romain.vasseur
 technologies: []
-elements: [Harp, Hermes, River, Signal Hub, Zeus Gateway]
+subject: Hermes
+concerns: [Harp, River, Signal Hub, Zeus Gateway]
 ---
 
 ## Decision Outcome

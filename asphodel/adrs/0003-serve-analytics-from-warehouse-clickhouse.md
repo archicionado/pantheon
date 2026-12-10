@@ -5,7 +5,8 @@ status: Proposed
 date: 2026-03-17
 author: romain.vasseur
 technologies: [ClickHouse]
-elements: [Warehouse]
+subject: Warehouse
+concerns: [Dashboards]
 ---
 
 ## Decision Outcome

@@ -5,7 +5,7 @@ status: Deprecated
 date: 2026-05-20
 author: romain.vasseur
 technologies: [Angular]
-elements: [Elysian Fields]
+subject: Elysian Fields
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-05-14
 author: romain.vasseur
 technologies: [FluentValidation]
-elements: [Lethe API, Request Validator]
+subject: Lethe API
+concerns: [Lethe]
 ---
 
 ## Decision Outcome

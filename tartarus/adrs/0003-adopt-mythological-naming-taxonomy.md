@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-09-21
 author: romain.vasseur
 technologies: []
-elements: [Cerberus, Charon, Minos, Tartarus]
+subject: Tartarus
+concerns: [Cerberus, Charon, Minos]
 related: [4, 6]
 ---
 

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-03-30
 author: romain.vasseur
 technologies: [Azure Event Grid]
-elements: [Atropos, Signal Hub]
+subject: Signal Hub
+concerns: [Atropos]
 ---
 
 ## Decision Outcome

@@ -5,7 +5,7 @@ status: Proposed
 date: 2026-09-02
 author: romain.vasseur
 technologies: [ONNX Runtime]
-elements: [Feed Service]
+subject: Feed Service
 ---
 
 ## Decision Outcome

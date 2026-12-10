@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-01-25
 author: romain.vasseur
 technologies: [Elasticsearch]
-elements: [Shadows]
+subject: Shadows
 ---
 
 ## Decision Outcome

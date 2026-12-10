@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-05-06
 author: romain.vasseur
 technologies: [Flutter]
-elements: [Elysium App]
+subject: Elysium App
+concerns: [Elysium]
 ---
 
 ## Decision Outcome

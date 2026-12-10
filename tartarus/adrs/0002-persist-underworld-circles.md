@@ -5,7 +5,9 @@ status: Accepted
 date: 2026-09-21
 author: romain.vasseur
 technologies: [PostgreSQL]
-elements: [Charon, Minos, Mnemosyne]
+subject: Charon
+concerns: [Minos, Mnemosyne]
+impacts: [Anamnesis]
 related: [1, 4, 9]
 ---
 

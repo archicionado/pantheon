@@ -5,7 +5,7 @@ status: Accepted
 date: 2026-02-04
 author: romain.vasseur
 technologies: [YARP]
-elements: [Zeus Gateway]
+subject: Zeus Gateway
 ---
 
 ## Decision Outcome

@@ -5,7 +5,8 @@ status: Accepted
 date: 2026-06-09
 author: romain.vasseur
 technologies: [.NET Worker Service, Go]
-elements: [Forge Worker, Hephaestus CLI]
+subject: Forge Worker
+concerns: [Hephaestus CLI]
 supersedes: [5]
 ---
 
